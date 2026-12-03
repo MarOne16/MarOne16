@@ -1,56 +1,84 @@
-# Hi there, I'm Marouane Qaos! 👋
+<h1 align="center">Marouane Qaos</h1>
 
+<p align="center">
+  <b>Full-Stack Developer</b> — React / Node.js · IoT &amp; Data Platforms
+</p>
 
-
----
-
-## About me
-
-- 🔭 Currently exploring modern web development and open-source collaboration.
-- 🌱 Always learning: improving skills in JavaScript/TypeScript, Node.js, and React.
-- 👯 I enjoy contributing to projects that solve practical problems and improve developer experience.
-- 💬 Ask me about building small utilities, automation, or how I learn new tech quickly.
-
-## Skills & Tools
-
-- Languages: JavaScript, TypeScript, Python
-- Frameworks & Libraries: React, Node.js, Express
-- Databases: PostgreSQL, MongoDB
-- Tools: Git, Docker, VS Code, npm/yarn
-
-*(If any of the above should be added/removed or you want specific technologies listed, tell me and I'll update it.)*
-
-## Selected Projects
-
-- 🔧 Project 1 — short one-line description of a repo or project you want to highlight.
-- 📦 Project 2 — short one-line description for another repo.
-
-(You can replace the items above with your pinned repo names and links.)
-
-## What I'm learning
-
-- Advanced TypeScript patterns and typings
-- Building more robust backend APIs with Node and TypeScript
-- Improving testing and CI workflows
-
-## Open to collaboration
-
-I'm open to collaborating on small-to-medium open-source projects, mentorship, and learning partnerships. If you have an idea or want to build something together, let's connect.
-
-## GitHub Stats
-
-- Activity graph shown at the top — keeps a history of my public contributions.
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=marone16&layout=compact&theme=tokyo-night)
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=marone16&show_icons=true&theme=tokyo-night&count_private=true)
+<p align="center">
+  <a href="https://www.linkedin.com/in/marouane-qaos-443a2121a">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:maroanqaos@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://img.shields.io/badge/Casablanca,%20Morocco-2F855A?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://img.shields.io/badge/Open%20to%20opportunities-444?style=for-the-badge" alt="Open to opportunities" />
+</p>
 
 ---
 
-## Contact
+### 👋 About me
 
-- GitHub: [@MarOne16](https://github.com/MarOne16)
+- 🏢 Full-Stack Developer at **ABA Technology**, building an enterprise **IoT &amp; Data** platform (multi-tenant SaaS) from scratch in **React 19 / TypeScript** and **Node.js**.
+- 🎓 Student at **1337 — 42 Network**: common core completed at **100%**, now in the advanced part. Solid foundations in systems, networking and containerization.
+- 🧩 Problem-solving mindset — I don't leave a blocker unresolved, whatever path it takes to clear it.
+- 🌍 Based in Casablanca, Morocco · **open to full-stack opportunities** (on-site / remote).
+- 🗣️ Arabic (native) · English (professional) · Italian &amp; French (intermediate)
+
+### 🛠️ Tech stack
+
+**Front-end**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Back-end &amp; data**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**DevOps &amp; tooling**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![nginx](https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Languages &amp; systems**
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+### 📌 Featured projects
+
+<p>
+  <a href="https://github.com/MarOne16/auth-service">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MarOne16&repo=auth-service&theme=tokyonight" alt="auth-service" />
+  </a>
+  <a href="https://github.com/MarOne16/shared-ui">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MarOne16&repo=shared-ui&theme=tokyonight" alt="shared-ui" />
+  </a>
+</p>
+
+- **[auth-service](https://github.com/MarOne16/auth-service)** — TypeScript / Node / React auth service: JWT access + refresh with rotation &amp; revocation, **TOTP 2FA** with recovery codes, RBAC, **PostgreSQL + Prisma** migrations, Vitest tests, GitHub Actions CI.
+- **[shared-ui](https://github.com/MarOne16/shared-ui)** — React + TypeScript component library driven by a **design-token** system, with accessible typed components, an ESM + types build, and Testing Library tests.
+
+### 📊 GitHub stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MarOne16&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarOne16&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
 
 ---
 
-Thanks for visiting my profile — feel free to explore my repositories and reach out if you'd like to collaborate!
+<p align="center"><i>Thanks for stopping by — feel free to explore my repositories.</i></p>
