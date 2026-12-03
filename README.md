@@ -11,7 +11,7 @@
   <a href="mailto:maroanqaos@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Casablanca,%20Morocco-2F855A?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://img.shields.io/badge/Paris,%20France-2F855A?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
   <img src="https://img.shields.io/badge/Open%20to%20opportunities-444?style=for-the-badge" alt="Open to opportunities" />
 </p>
 
@@ -19,10 +19,10 @@
 
 ### 👋 About me
 
-- 🏢 Full-Stack Developer at **ABA Technology**, building an enterprise **IoT &amp; Data** platform (multi-tenant SaaS) from scratch in **React 19 / TypeScript** and **Node.js**.
-- 🎓 Student at **1337 — 42 Network**: common core completed at **100%**, now in the advanced part. Solid foundations in systems, networking and containerization.
+- 🏢 Built the front-end of an enterprise **IoT &amp; Data** platform (multi-tenant SaaS) from scratch at **ABA Technology** — **React 19 / TypeScript** and **Node.js** (Sep 2025 – Dec 2026).
+- 🎓 Student at **42 Paris** (42 Network): common core completed at **100%**, now in the advanced part. Solid foundations in systems, networking and containerization.
 - 🧩 Problem-solving mindset — I don't leave a blocker unresolved, whatever path it takes to clear it.
-- 🌍 Based in Casablanca, Morocco · **open to full-stack opportunities** (on-site / remote).
+- 🌍 Based in Paris, France · **open to full-stack opportunities** (on-site / remote).
 - 🗣️ Arabic (native) · English (professional) · Italian &amp; French (intermediate)
 
 ### 🛠️ Tech stack
