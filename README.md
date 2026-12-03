@@ -60,24 +60,24 @@
 
 ### 📌 Featured projects
 
-<p>
-  <a href="https://github.com/MarOne16/auth-service">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MarOne16&repo=auth-service&theme=tokyonight" alt="auth-service" />
-  </a>
-  <a href="https://github.com/MarOne16/shared-ui">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MarOne16&repo=shared-ui&theme=tokyonight" alt="shared-ui" />
-  </a>
-</p>
+**[auth-service](https://github.com/MarOne16/auth-service)**  
+![CI](https://img.shields.io/github/actions/workflow/status/MarOne16/auth-service/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white)
+![Top language](https://img.shields.io/github/languages/top/MarOne16/auth-service?style=flat-square)
+![Last commit](https://img.shields.io/github/last-commit/MarOne16/auth-service?style=flat-square)
+![Stars](https://img.shields.io/github/stars/MarOne16/auth-service?style=flat-square)  
+TypeScript / Node / React auth service: JWT access + refresh with rotation &amp; revocation, **TOTP 2FA** with recovery codes, RBAC, **PostgreSQL + Prisma** migrations, Vitest tests, GitHub Actions CI.
 
-- **[auth-service](https://github.com/MarOne16/auth-service)** — TypeScript / Node / React auth service: JWT access + refresh with rotation &amp; revocation, **TOTP 2FA** with recovery codes, RBAC, **PostgreSQL + Prisma** migrations, Vitest tests, GitHub Actions CI.
-- **[shared-ui](https://github.com/MarOne16/shared-ui)** — React + TypeScript component library driven by a **design-token** system, with accessible typed components, an ESM + types build, and Testing Library tests.
+**[shared-ui](https://github.com/MarOne16/shared-ui)**  
+![CI](https://img.shields.io/github/actions/workflow/status/MarOne16/shared-ui/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white)
+![Top language](https://img.shields.io/github/languages/top/MarOne16/shared-ui?style=flat-square)
+![Last commit](https://img.shields.io/github/last-commit/MarOne16/shared-ui?style=flat-square)
+![Stars](https://img.shields.io/github/stars/MarOne16/shared-ui?style=flat-square)  
+React + TypeScript component library driven by a **design-token** system, with accessible typed components, an ESM + types build, and Testing Library tests.
 
-### 📊 GitHub stats
+### 📊 GitHub
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MarOne16&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarOne16&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+![Followers](https://img.shields.io/github/followers/MarOne16?style=social)
+&nbsp;·&nbsp; Explore the pinned repositories above for my latest work.
 
 ---
 
